@@ -172,6 +172,28 @@
     }
   }
 
+  /* Play demo video when scrolled into view, pause when out of view */
+  var video = document.querySelector(".video-frame video");
+  if (video) {
+    var playVideo = function () {
+      var p = video.play();
+      if (p && p.catch) { p.catch(function () {}); }
+    };
+    if ("IntersectionObserver" in window) {
+      var vio = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) { playVideo(); } else { video.pause(); }
+          });
+        },
+        { threshold: 0.35 }
+      );
+      vio.observe(video);
+    } else {
+      playVideo();
+    }
+  }
+
   /* Contact form (demo handling) */
   var form = document.getElementById("contactForm");
   var success = document.getElementById("formSuccess");
