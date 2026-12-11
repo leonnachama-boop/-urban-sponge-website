@@ -566,20 +566,44 @@ blockquote::before { content: "“"; display: block; font-size: 3.4rem; color: v
   --pos: 50%;
   position: relative;
   max-width: 900px;
-  aspect-ratio: 16 / 7;
+  height: clamp(240px, 42vw, 400px);
   border-radius: var(--radius);
   overflow: hidden;
   box-shadow: var(--shadow);
   margin-bottom: 2.5rem;
   user-select: none;
+  background: #e8ede9;
 }
-.ba-layer { position: absolute; inset: 0; }
+.ba-layer { position: absolute; inset: 0; background-size: cover; background-position: center; }
 .ba-before {
-  background: linear-gradient(135deg, #565d66 0%, #3a4046 60%, #2e3339 100%);
+  background-image: url("../assets/before.svg");
   clip-path: inset(0 calc(100% - var(--pos)) 0 0);
 }
 .ba-after {
-  background: linear-gradient(135deg, #0d3b2e 0%, #1e6b4f 55%, #8fd6a4 100%);
+  background-image: url("../assets/after.svg");
+}
+.ba-divider {
+  position: absolute;
+  top: 0; bottom: 0;
+  left: var(--pos);
+  width: 3px;
+  margin-left: -1.5px;
+  background: var(--white);
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.4);
+  pointer-events: none;
+}
+.ba-divider::after {
+  content: "⇄";
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 40px; height: 40px;
+  display: grid; place-items: center;
+  background: var(--white);
+  color: var(--green-dark);
+  border-radius: 50%;
+  font-size: 1.1rem;
+  box-shadow: var(--shadow-soft);
 }
 .ba-label {
   position: absolute;
