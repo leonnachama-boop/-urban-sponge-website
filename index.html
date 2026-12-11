@@ -5,11 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Urban Sponge — Turning cities into sponges.</title>
   <meta name="description" content="The Urban Sponge is a full-service climate adaptation company. We plan, implement and maintain sponge city solutions for municipalities, companies and property developers." />
+  <meta property="og:title" content="The Urban Sponge — Turning cities into sponges." />
+  <meta property="og:description" content="Full-service climate adaptation: we plan, implement and maintain sponge city solutions for municipalities, companies and property developers." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://leonnachama-boop.github.io/-urban-sponge-website/" />
+  <meta property="og:image" content="https://leonnachama-boop.github.io/-urban-sponge-website/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Urban Sponge — Turning cities into sponges." />
+  <meta name="twitter:description" content="Full-service climate adaptation: sponge city solutions from one provider." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 </head>
 <body>
 
@@ -43,6 +51,9 @@
     <!-- ============ HERO ============ -->
     <section class="hero" id="home">
       <div class="hero-bg" aria-hidden="true">
+        <video class="hero-video" autoplay muted loop playsinline preload="auto">
+          <source src="assets/sponge-city.mp4" type="video/mp4" />
+        </video>
         <div class="blob blob-1"></div>
         <div class="blob blob-2"></div>
         <div class="rain" id="rain"></div>
@@ -232,6 +243,15 @@
             <!-- sewer pipe -->
             <rect x="620" y="396" width="260" height="30" rx="15" fill="#6b7f8a"/>
             <line x1="640" y1="411" x2="860" y2="411" stroke="#9fb3bd" stroke-width="4" stroke-dasharray="14 10"/>
+            <!-- facade greening on building C -->
+            <g fill="#2e8b62" opacity="0.9">
+              <ellipse cx="600" cy="200" rx="7" ry="12"/><ellipse cx="615" cy="235" rx="7" ry="12"/>
+              <ellipse cx="600" cy="268" rx="7" ry="12"/><ellipse cx="700" cy="205" rx="7" ry="12"/>
+              <ellipse cx="712" cy="245" rx="7" ry="12"/><ellipse cx="700" cy="275" rx="7" ry="12"/>
+            </g>
+            <!-- rain barrel next to downpipe -->
+            <rect x="458" y="284" width="20" height="18" rx="4" fill="#8a6f55" stroke="#6b543e" stroke-width="1.5"/>
+            <path d="M 452 288 L 452 300" stroke="#1b7fb0" stroke-width="4" fill="none"/>
           </svg>
           <button class="hotspot" data-spot="greenroof" style="left:16%;top:29%" aria-label="Green roof">+</button>
           <button class="hotspot" data-spot="cistern" style="left:42%;top:87%" aria-label="Cistern and rainwater storage">+</button>
@@ -239,6 +259,8 @@
           <button class="hotspot" data-spot="street" style="left:60%;top:70%" aria-label="Permeable pavement">+</button>
           <button class="hotspot" data-spot="tree" style="left:83%;top:52%" aria-label="Street trees">+</button>
           <button class="hotspot" data-spot="sewer" style="left:84%;top:92%" aria-label="Conventional sewer system">+</button>
+          <button class="hotspot" data-spot="facade" style="left:71%;top:60%" aria-label="Facade greening">+</button>
+          <button class="hotspot" data-spot="barrel" style="left:51%;top:67%" aria-label="Rain barrel">+</button>
         </div>
         <div class="city-detail reveal" id="cityDetail">
           <h3 id="cityTitle">Pick a + marker</h3>
@@ -360,6 +382,49 @@
           A fictional example project demonstrating our business model: transforming a 10,000 m²
           corporate property with sealed parking areas and high summer temperatures into a climate-resilient campus.
         </p>
+        <div class="filter-bar reveal">
+          <button class="filter-btn is-active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="municipality">Municipalities</button>
+          <button class="filter-btn" data-filter="business">Businesses</button>
+          <button class="filter-btn" data-filter="developer">Developers</button>
+        </div>
+        <div class="gallery reveal" id="gallery">
+          <article class="gallery-card" data-category="business">
+            <div class="gallery-thumb thumb-business"></div>
+            <h3>Corporate Sponge Campus</h3>
+            <p>Business · 10,000 m² · green roof, depaving, cistern</p>
+          </article>
+          <article class="gallery-card" data-category="municipality">
+            <div class="gallery-thumb thumb-municipality"></div>
+            <h3>City Park Revitalization</h3>
+            <p>Municipality · 3,200 m² · swales, permeable paths</p>
+          </article>
+          <article class="gallery-card" data-category="developer">
+            <div class="gallery-thumb thumb-developer"></div>
+            <h3>New Residential District</h3>
+            <p>Developer · 8,500 m² · rain gardens, tree pits</p>
+          </article>
+          <article class="gallery-card" data-category="municipality">
+            <div class="gallery-thumb thumb-municipality-2"></div>
+            <h3>Schoolyard Depaving</h3>
+            <p>Municipality · 1,200 m² · unsealed play areas</p>
+          </article>
+          <article class="gallery-card" data-category="business">
+            <div class="gallery-thumb thumb-business-2"></div>
+            <h3>Office Roof Greening</h3>
+            <p>Business · 900 m² · extensive green roof + solar</p>
+          </article>
+          <article class="gallery-card" data-category="developer">
+            <div class="gallery-thumb thumb-developer-2"></div>
+            <h3>Mixed-Use Quarter</h3>
+            <p>Developer · 12,000 m² · cistern, green corridors</p>
+          </article>
+        </div>
+        <div class="ba-slider reveal" id="baSlider">
+          <div class="ba-layer ba-after"><span class="ba-label">After · sponge campus</span></div>
+          <div class="ba-layer ba-before"><span class="ba-label">Before · sealed parking</span></div>
+          <input type="range" id="baRange" min="0" max="100" value="50" aria-label="Compare before and after" />
+        </div>
         <div class="project-grid">
           <div class="reveal">
             <h3>Planned measures</h3>
@@ -474,6 +539,36 @@
           <div class="reveal"><h3>🎯 Mission</h3><p>We transform urban spaces into climate-resilient environments through innovative water management, sustainable infrastructure and intelligent urban planning.</p></div>
           <div class="reveal"><h3>🔭 Vision</h3><p>A future in which every city can absorb, store and reuse rainwater instead of wasting it — where the sponge city principle is an essential part of modern urban development.</p></div>
           <div class="reveal"><h3>💚 Values</h3><p>Sustainability, innovation, responsibility, transparency and partnership — we document our environmental impact and communicate results honestly.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <p class="eyebrow reveal">FAQ</p>
+        <h2 class="reveal">Common questions</h2>
+        <div class="faq-list">
+          <details class="reveal">
+            <summary>How much does a sponge city project cost?</summary>
+            <p>It depends on the property and the selected measures. Our fictional 10,000 m² reference campus is estimated at €700,000 in direct costs. Every project starts with a free Climate Check, followed by a transparent, itemized quotation.</p>
+          </details>
+          <details class="reveal">
+            <summary>Are there public funding programs?</summary>
+            <p>Yes — many municipalities and federal states support climate adaptation measures, provided the project meets the eligibility requirements. We help you identify suitable programs, but our model does not depend on subsidies.</p>
+          </details>
+          <details class="reveal">
+            <summary>Who takes care of maintenance afterwards?</summary>
+            <p>We do. Long-term maintenance contracts cover green roofs, plants, rainwater systems and monitoring — so the measures keep working for decades, not just at handover.</p>
+          </details>
+          <details class="reveal">
+            <summary>Is every property suitable?</summary>
+            <p>Not every measure fits every site. That's why each project begins with a site assessment covering soil, drainage and sealing. If infiltration is not possible, we combine storage, evaporation and reuse instead.</p>
+          </details>
+          <details class="reveal">
+            <summary>How long does a project take?</summary>
+            <p>Typical projects run from the first assessment to completion in a few months, depending on scope and permits. The free Climate Check gives you a realistic timeline for your property.</p>
+          </details>
         </div>
       </div>
     </section>

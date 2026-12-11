@@ -141,6 +141,14 @@
     sewer: {
       title: "The Conventional Sewer",
       text: "Without sponge city measures, rainwater is drained away as fast as possible. During heavy rainfall the sewer system overflows — that's exactly what the sponge city principle prevents."
+    },
+    facade: {
+      title: "Facade Greening",
+      text: "Climbing plants on building walls catch rainwater, cool the facade through evaporation and improve air quality — a low-cost measure with a big microclimate effect."
+    },
+    barrel: {
+      title: "Rain Barrel",
+      text: "A simple barrel at the downspout collects rainwater for watering plants and green spaces — a small measure that visibly reduces drinking water demand."
     }
   };
   var hotspots = document.querySelectorAll(".hotspot");
@@ -171,6 +179,30 @@
       rain.appendChild(drop);
     }
   }
+
+  /* Before/after slider */
+  var baSlider = document.getElementById("baSlider");
+  var baRange = document.getElementById("baRange");
+  if (baSlider && baRange) {
+    baRange.addEventListener("input", function () {
+      baSlider.style.setProperty("--pos", baRange.value + "%");
+    });
+  }
+
+  /* Project gallery filter */
+  var filterBtns = document.querySelectorAll(".filter-btn");
+  var galleryCards = document.querySelectorAll(".gallery-card");
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      filterBtns.forEach(function (b) { b.classList.remove("is-active"); });
+      btn.classList.add("is-active");
+      var f = btn.getAttribute("data-filter");
+      galleryCards.forEach(function (card) {
+        var show = f === "all" || card.getAttribute("data-category") === f;
+        card.classList.toggle("hidden", !show);
+      });
+    });
+  });
 
   /* Play demo video when scrolled into view, pause when out of view */
   var video = document.querySelector(".video-frame video");
