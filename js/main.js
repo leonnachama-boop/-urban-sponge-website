@@ -176,6 +176,8 @@
   var video = document.querySelector(".video-frame video");
   if (video) {
     var playVideo = function () {
+      video.defaultMuted = true;
+      video.muted = true;
       var p = video.play();
       if (p && p.catch) { p.catch(function () {}); }
     };
