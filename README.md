@@ -1,15 +1,22 @@
 # The Urban Sponge — Website
 
-Modern one-page website for **The Urban Sponge** — "Turning cities into sponges."
+Modern multi-page website for **The Urban Sponge** — "Turning cities into sponges."
 
 Full-service climate adaptation company: sponge city solutions for municipalities,
 companies and property developers.
 
-## Structure
+## Pages (main menu)
 
-- `index.html` — all sections (hero, problem, sponge city principle, solutions, process, reference project, USP, target groups, Climate Check CTA, about, contact)
-- `css/styles.css` — corporate design (dark green / light green / water blue / white), responsive, reduced-motion support
-- `js/main.js` — sticky nav, mobile menu, scroll reveals, counters, interactive principle tabs, hero rain animation, demo contact form
+- `index.html` — Home (hero, problem)
+- `sponge-city.html` — sponge city principle, interactive + hotspot illustration, demo video
+- `solutions.html` — five service categories, 5-phase process, USPs
+- `projects.html` — project gallery with filter, before/after slider, example project + financials
+- `customers.html` — businesses & municipalities
+- `about.html` — mission/vision/values, FAQ
+- `contact.html` — Climate Check CTA, contact form
+
+Shared: `css/styles.css`, `js/main.js`, `assets/` (video, photos, favicon).
+Chat assistant (rule-based) is embedded on every page.
 
 ## Run locally
 

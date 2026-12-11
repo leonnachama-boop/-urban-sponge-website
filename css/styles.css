@@ -767,3 +767,7 @@ blockquote::before { content: "“"; display: block; font-size: 3.4rem; color: v
 
 /* hidden attribute must win over display:flex */
 .chat-panel[hidden] { display: none; }
+
+/* ---------- Active nav item (multi-page) ---------- */
+.nav-links a.active { color: var(--green-light); font-weight: 700; }
+.site-header.scrolled .nav-links a.active { color: var(--blue-deep); }

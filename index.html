@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Urban Sponge — Turning cities into sponges.</title>
+  <title>Home — The Urban Sponge</title>
   <meta name="description" content="The Urban Sponge is a full-service climate adaptation company. We plan, implement and maintain sponge city solutions for municipalities, companies and property developers." />
   <meta property="og:title" content="The Urban Sponge — Turning cities into sponges." />
   <meta property="og:description" content="Full-service climate adaptation: we plan, implement and maintain sponge city solutions for municipalities, companies and property developers." />
@@ -20,11 +20,9 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 </head>
 <body>
-
-  <!-- ============ HEADER / NAV ============ -->
   <header class="site-header" id="top">
     <nav class="nav container" aria-label="Main navigation">
-      <a href="#home" class="brand">
+      <a href="index.html" class="brand">
         <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
           <path d="M24 4C24 4 8 22 8 32a16 16 0 0 0 32 0C40 22 24 4 24 4Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
           <path d="M16 32a8 8 0 0 0 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
@@ -35,20 +33,19 @@
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#sponge-city">The Sponge City</a></li>
-        <li><a href="#explore">Explore</a></li>
-        <li><a href="#solutions">Our Solutions</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#businesses">For Businesses</a></li>
-        <li><a href="#municipalities">For Municipalities</a></li>
-        <li><a href="#about">About Us</a></li>
-        <li><a href="#contact" class="btn btn-primary btn-small">Free Climate Check</a></li>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="sponge-city.html">The Sponge City</a></li>
+        <li><a href="solutions.html">Our Solutions</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="customers.html">Customers</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="btn btn-primary btn-small">Free Climate Check</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <!-- ============ HERO ============ -->
+<!-- ============ HERO ============ -->
     <section class="hero" id="home">
       <div class="hero-bg" aria-hidden="true">
         <div class="blob blob-1"></div>
@@ -63,8 +60,8 @@
           by retaining, storing, infiltrating and reusing rainwater exactly where it falls.
         </p>
         <div class="hero-cta reveal">
-          <a href="#contact" class="btn btn-primary">Transform your urban space</a>
-          <a href="#contact" class="btn btn-ghost">Start with your free Climate Check</a>
+          <a href="contact.html" class="btn btn-primary">Transform your urban space</a>
+          <a href="contact.html" class="btn btn-ghost">Start with your free Climate Check</a>
         </div>
         <div class="hero-stats reveal">
           <div class="stat"><span class="stat-num" data-count="5">0</span><span class="stat-label">sponge principles</span></div>
@@ -76,7 +73,7 @@
       <a href="#problem" class="scroll-hint" aria-label="Scroll down"><span></span></a>
     </section>
 
-    <!-- ============ PROBLEM ============ -->
+<!-- ============ PROBLEM ============ -->
     <section class="section" id="problem">
       <div class="container">
         <p class="eyebrow reveal">The Problem</p>
@@ -114,522 +111,11 @@
         </div>
       </div>
     </section>
-
-    <!-- ============ SPONGE CITY PRINCIPLE ============ -->
-    <section class="section section-alt" id="sponge-city">
-      <div class="container">
-        <p class="eyebrow reveal">Our Solution</p>
-        <h2 class="reveal">The Sponge City Principle</h2>
-        <p class="section-lead reveal">
-          A sponge city works like a natural sponge: it absorbs, stores, filters, infiltrates
-          and releases rainwater through natural and technical systems — instead of draining it away.
-        </p>
-        <div class="principles">
-          <button class="principle reveal is-active" data-principle="retention">
-            <span class="principle-num">1</span><span class="principle-name">Retention</span>
-          </button>
-          <button class="principle reveal" data-principle="infiltration">
-            <span class="principle-num">2</span><span class="principle-name">Infiltration</span>
-          </button>
-          <button class="principle reveal" data-principle="storage">
-            <span class="principle-num">3</span><span class="principle-name">Storage</span>
-          </button>
-          <button class="principle reveal" data-principle="evaporation">
-            <span class="principle-num">4</span><span class="principle-name">Evaporation</span>
-          </button>
-          <button class="principle reveal" data-principle="reuse">
-            <span class="principle-num">5</span><span class="principle-name">Reuse</span>
-          </button>
-        </div>
-        <div class="principle-detail reveal" id="principleDetail">
-          <h3 id="principleTitle">Retention</h3>
-          <p id="principleText">Rainwater is temporarily retained on site instead of being drained away immediately — reducing peak loads on drainage systems.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ INTERACTIVE CITY ILLUSTRATION ============ -->
-    <section class="section" id="explore">
-      <div class="container">
-        <p class="eyebrow reveal">Interactive</p>
-        <h2 class="reveal">Explore the sponge city</h2>
-        <p class="section-lead reveal">
-          Click the + markers on the city illustration to discover how rainwater is
-          retained, infiltrated, stored and reused — street by street.
-        </p>
-        <div class="city-scene reveal">
-          <svg viewBox="0 0 900 440" role="img" aria-label="Illustrated city cross-section with sponge city measures" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#e2f4fb"/>
-                <stop offset="1" stop-color="#f7faf8"/>
-              </linearGradient>
-              <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#8a6f55"/>
-                <stop offset="1" stop-color="#6b543e"/>
-              </linearGradient>
-            </defs>
-            <!-- sky -->
-            <rect x="0" y="0" width="900" height="302" fill="url(#sky)"/>
-            <circle cx="790" cy="58" r="30" fill="#ffd66b"/>
-            <g fill="#ffffff" opacity="0.9">
-              <ellipse cx="150" cy="58" rx="46" ry="18"/>
-              <ellipse cx="185" cy="48" rx="34" ry="15"/>
-              <ellipse cx="118" cy="48" rx="28" ry="13"/>
-            </g>
-            <g class="rain-lines" stroke="#2fa8dd" stroke-width="2.5" stroke-linecap="round" opacity="0.75">
-              <line class="rain-line" x1="120" y1="82" x2="120" y2="96"/>
-              <line class="rain-line" x1="150" y1="88" x2="150" y2="102" style="animation-delay:.2s"/>
-              <line class="rain-line" x1="180" y1="82" x2="180" y2="96" style="animation-delay:.45s"/>
-              <line class="rain-line" x1="210" y1="90" x2="210" y2="104" style="animation-delay:.1s"/>
-              <line class="rain-line" x1="240" y1="84" x2="240" y2="98" style="animation-delay:.6s"/>
-            </g>
-            <!-- ground -->
-            <rect x="0" y="300" width="900" height="140" fill="url(#soil)"/>
-            <rect x="0" y="300" width="900" height="16" fill="#1e6b4f"/>
-            <!-- building A with green roof -->
-            <rect x="60" y="152" width="180" height="148" fill="#d8e6df" stroke="#0d3b2e" stroke-width="2"/>
-            <rect x="60" y="138" width="180" height="16" rx="3" fill="#1e6b4f"/>
-            <g stroke="#8fd6a4" stroke-width="3" stroke-linecap="round">
-              <line x1="80" y1="138" x2="80" y2="128"/><line x1="110" y1="138" x2="110" y2="126"/>
-              <line x1="140" y1="138" x2="140" y2="129"/><line x1="170" y1="138" x2="170" y2="125"/>
-              <line x1="200" y1="138" x2="200" y2="128"/><line x1="225" y1="138" x2="225" y2="126"/>
-            </g>
-            <g fill="#ffffff" stroke="#0d3b2e" stroke-width="1.5">
-              <rect x="80" y="170" width="26" height="30"/><rect x="126" y="170" width="26" height="30"/><rect x="172" y="170" width="26" height="30"/>
-              <rect x="80" y="216" width="26" height="30"/><rect x="126" y="216" width="26" height="30"/><rect x="172" y="216" width="26" height="30"/>
-              <rect x="80" y="262" width="26" height="30"/><rect x="126" y="262" width="26" height="30"/><rect x="172" y="262" width="26" height="30"/>
-            </g>
-            <!-- building B with downpipe to cistern -->
-            <rect x="300" y="112" width="150" height="188" fill="#cfe0ea" stroke="#0d3b2e" stroke-width="2"/>
-            <rect x="300" y="104" width="150" height="10" rx="3" fill="#9aa5ad"/>
-            <g fill="#ffffff" stroke="#0d3b2e" stroke-width="1.5">
-              <rect x="318" y="128" width="26" height="30"/><rect x="364" y="128" width="26" height="30"/><rect x="410" y="128" width="26" height="30"/>
-              <rect x="318" y="176" width="26" height="30"/><rect x="364" y="176" width="26" height="30"/><rect x="410" y="176" width="26" height="30"/>
-              <rect x="318" y="224" width="26" height="30"/><rect x="364" y="224" width="26" height="30"/><rect x="410" y="224" width="26" height="30"/>
-            </g>
-            <path d="M 452 112 L 452 300 L 378 300 L 378 358" fill="none" stroke="#1b7fb0" stroke-width="6" stroke-linecap="round"/>
-            <!-- building C -->
-            <rect x="560" y="162" width="170" height="138" fill="#e8ded2" stroke="#0d3b2e" stroke-width="2"/>
-            <rect x="560" y="154" width="170" height="10" rx="3" fill="#9aa5ad"/>
-            <g fill="#ffffff" stroke="#0d3b2e" stroke-width="1.5">
-              <rect x="578" y="180" width="26" height="30"/><rect x="624" y="180" width="26" height="30"/><rect x="680" y="180" width="26" height="30"/>
-              <rect x="578" y="228" width="26" height="30"/><rect x="624" y="228" width="26" height="30"/><rect x="680" y="228" width="26" height="30"/>
-            </g>
-            <!-- street: asphalt + permeable section -->
-            <rect x="470" y="300" width="270" height="26" fill="#9aa5ad"/>
-            <rect x="480" y="300" width="130" height="26" fill="#b9c6bd" stroke="#1e6b4f" stroke-width="1.5" stroke-dasharray="6 4"/>
-            <!-- runoff arrow from street into swale -->
-            <path d="M 455 306 C 445 312, 440 316, 432 318" fill="none" stroke="#2fa8dd" stroke-width="3" stroke-dasharray="5 4" marker-end="none"/>
-            <!-- rain garden / swale -->
-            <path d="M 380 316 Q 430 336 480 316 L 480 322 Q 430 344 380 322 Z" fill="#4d8f6a"/>
-            <g stroke="#8fd6a4" stroke-width="3" stroke-linecap="round">
-              <line x1="400" y1="318" x2="398" y2="308"/><line x1="418" y1="321" x2="418" y2="310"/>
-              <line x1="436" y1="322" x2="438" y2="311"/><line x1="454" y1="320" x2="456" y2="310"/>
-            </g>
-            <!-- tree with enlarged tree pit -->
-            <rect x="742" y="252" width="12" height="52" fill="#6b543e"/>
-            <circle cx="748" cy="232" r="30" fill="#1e6b4f"/>
-            <circle cx="726" cy="244" r="18" fill="#2e8b62"/>
-            <circle cx="770" cy="246" r="16" fill="#2e8b62"/>
-            <rect x="726" y="298" width="46" height="10" rx="4" fill="#4d8f6a"/>
-            <!-- underground cistern + overflow -->
-            <rect x="330" y="358" width="96" height="52" rx="10" fill="#2fa8dd" opacity="0.9" stroke="#1b7fb0" stroke-width="2"/>
-            <path d="M 426 384 L 452 384 L 452 330" fill="none" stroke="#1b7fb0" stroke-width="5" stroke-dasharray="7 5"/>
-            <path d="M 452 330 C 452 322, 446 318, 436 317" fill="none" stroke="#2fa8dd" stroke-width="3" stroke-dasharray="4 4"/>
-            <!-- sewer pipe -->
-            <rect x="620" y="396" width="260" height="30" rx="15" fill="#6b7f8a"/>
-            <line x1="640" y1="411" x2="860" y2="411" stroke="#9fb3bd" stroke-width="4" stroke-dasharray="14 10"/>
-            <!-- facade greening on building C -->
-            <g fill="#2e8b62" opacity="0.9">
-              <ellipse cx="600" cy="200" rx="7" ry="12"/><ellipse cx="615" cy="235" rx="7" ry="12"/>
-              <ellipse cx="600" cy="268" rx="7" ry="12"/><ellipse cx="700" cy="205" rx="7" ry="12"/>
-              <ellipse cx="712" cy="245" rx="7" ry="12"/><ellipse cx="700" cy="275" rx="7" ry="12"/>
-            </g>
-            <!-- rain barrel next to downpipe -->
-            <rect x="458" y="284" width="20" height="18" rx="4" fill="#8a6f55" stroke="#6b543e" stroke-width="1.5"/>
-            <path d="M 452 288 L 452 300" stroke="#1b7fb0" stroke-width="4" fill="none"/>
-          </svg>
-          <button class="hotspot" data-spot="greenroof" style="left:16%;top:29%" aria-label="Green roof">+</button>
-          <button class="hotspot" data-spot="cistern" style="left:42%;top:87%" aria-label="Cistern and rainwater storage">+</button>
-          <button class="hotspot" data-spot="swale" style="left:48%;top:72%" aria-label="Rain garden and swale">+</button>
-          <button class="hotspot" data-spot="street" style="left:60%;top:70%" aria-label="Permeable pavement">+</button>
-          <button class="hotspot" data-spot="tree" style="left:83%;top:52%" aria-label="Street trees">+</button>
-          <button class="hotspot" data-spot="sewer" style="left:84%;top:92%" aria-label="Conventional sewer system">+</button>
-          <button class="hotspot" data-spot="facade" style="left:71%;top:60%" aria-label="Facade greening">+</button>
-          <button class="hotspot" data-spot="barrel" style="left:51%;top:67%" aria-label="Rain barrel">+</button>
-        </div>
-        <div class="city-detail reveal" id="cityDetail">
-          <h3 id="cityTitle">Pick a + marker</h3>
-          <p id="cityText">Tap any marker on the illustration to see what that sponge city measure does — and how it keeps rainwater in the city instead of draining it away.</p>
-          <a href="#solutions" class="text-link">See how we implement these measures →</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ VIDEO ============ -->
-    <section class="section section-alt" id="video">
-      <div class="container">
-        <p class="eyebrow reveal">Watch</p>
-        <h2 class="reveal">From downspout to sponge</h2>
-        <p class="section-lead reveal">
-          This is what happens today: a conventional downspout lets rainwater run straight into the
-          sewer. Our sponge city measures keep it in the city instead — retained, infiltrated,
-          stored and reused, like the cistern in the illustration above.
-        </p>
-        <div class="video-frame reveal">
-          <video controls autoplay muted loop playsinline preload="metadata">
-            <source src="assets/sponge-city.mp4" type="video/mp4" />
-            Your browser does not support the video tag.
-          </video>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ SOLUTIONS / SERVICES ============ -->
-    <section class="section" id="solutions">
-      <div class="container">
-        <p class="eyebrow reveal">Our Solutions</p>
-        <h2 class="reveal">Five service categories, one provider</h2>
-        <p class="section-lead reveal">
-          We are a full-service company. We don't just sell products — we plan, coordinate,
-          implement and maintain complete sponge city projects.
-        </p>
-        <div class="card-grid services">
-          <article class="card service reveal">
-            <div class="card-icon">🏠</div>
-            <h3>Green Roofs</h3>
-            <p>Planned and implemented on commercial, residential and public buildings.</p>
-            <ul>
-              <li>Rainwater retention</li>
-              <li>Evaporative cooling</li>
-              <li>Improved insulation</li>
-              <li>New urban green space &amp; biodiversity</li>
-            </ul>
-          </article>
-          <article class="card service reveal">
-            <div class="card-icon">🌸</div>
-            <h3>Rain Gardens &amp; Bioswales</h3>
-            <p>Specially planted areas that collect and temporarily retain rainwater.</p>
-            <ul>
-              <li>Improved local infiltration</li>
-              <li>Reduced surface runoff</li>
-              <li>Natural filtration of runoff</li>
-              <li>Better urban microclimate</li>
-            </ul>
-          </article>
-          <article class="card service reveal">
-            <div class="card-icon">🛢️</div>
-            <h3>Rainwater Harvesting</h3>
-            <p>Collection and storage systems that capture precipitation — mainly from roofs — for later use.</p>
-            <ul>
-              <li>Irrigation of green spaces</li>
-              <li>Watering trees and plants</li>
-              <li>Other non-potable applications</li>
-              <li>Less drinking water demand</li>
-            </ul>
-          </article>
-          <article class="card service reveal">
-            <div class="card-icon">🧩</div>
-            <h3>Permeable Surfaces &amp; Depaving</h3>
-            <p>We transform sealed areas into surfaces that let water through.</p>
-            <ul>
-              <li>Permeable paving &amp; gravel surfaces</li>
-              <li>Unsealed green areas</li>
-              <li>Redesigned parking spaces</li>
-              <li>More sustainable land use</li>
-            </ul>
-          </article>
-          <article class="card service reveal">
-            <div class="card-icon">🌳</div>
-            <h3>Urban Green Infrastructure</h3>
-            <p>Vegetation integrated into existing urban structures.</p>
-            <ul>
-              <li>Tree planting &amp; green courtyards</li>
-              <li>Urban green corridors</li>
-              <li>Shade and evaporative cooling</li>
-              <li>Higher quality of life</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ PROCESS ============ -->
-    <section class="section section-alt" id="process">
-      <div class="container">
-        <p class="eyebrow reveal">How We Work</p>
-        <h2 class="reveal">Full project lifecycle from one provider</h2>
-        <ol class="timeline">
-          <li class="reveal"><span class="phase">Phase 1</span><h3>Site Assessment</h3><p>We analyze surface sealing, vegetation, drainage, soil conditions, available space and flood/heat exposure.</p></li>
-          <li class="reveal"><span class="phase">Phase 2</span><h3>Individual Planning</h3><p>A customized sponge city concept with a technical and economic implementation plan.</p></li>
-          <li class="reveal"><span class="phase">Phase 3</span><h3>Project Coordination</h3><p>Budgeting, scheduling, procurement, subcontractor coordination and regulatory checks.</p></li>
-          <li class="reveal"><span class="phase">Phase 4</span><h3>Implementation</h3><p>Construction with our qualified team and specialist partners — from green roofs to depaving.</p></li>
-          <li class="reveal"><span class="phase">Phase 5</span><h3>Maintenance &amp; Monitoring</h3><p>Long-term care of green infrastructure and documented environmental performance.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ============ REFERENCE PROJECT ============ -->
-    <section class="section" id="projects">
-      <div class="container">
-        <p class="eyebrow reveal">Example Project</p>
-        <h2 class="reveal">Corporate Sponge Campus</h2>
-        <p class="section-lead reveal">
-          An example project demonstrating our business model: transforming a 10,000 m²
-          corporate property with sealed parking areas and high summer temperatures into a climate-resilient campus.
-        </p>
-        <div class="filter-bar reveal">
-          <button class="filter-btn is-active" data-filter="all">All</button>
-          <button class="filter-btn" data-filter="municipality">Municipalities</button>
-          <button class="filter-btn" data-filter="business">Businesses</button>
-          <button class="filter-btn" data-filter="developer">Developers</button>
-        </div>
-        <div class="gallery reveal" id="gallery">
-          <article class="gallery-card" data-category="business">
-            <div class="gallery-thumb thumb-business"></div>
-            <h3>Corporate Sponge Campus</h3>
-            <p>Business · 10,000 m² · green roof, depaving, cistern</p>
-          </article>
-          <article class="gallery-card" data-category="municipality">
-            <div class="gallery-thumb thumb-municipality"></div>
-            <h3>City Park Revitalization</h3>
-            <p>Municipality · 3,200 m² · swales, permeable paths</p>
-          </article>
-          <article class="gallery-card" data-category="developer">
-            <div class="gallery-thumb thumb-developer"></div>
-            <h3>New Residential District</h3>
-            <p>Developer · 8,500 m² · rain gardens, tree pits</p>
-          </article>
-          <article class="gallery-card" data-category="municipality">
-            <div class="gallery-thumb thumb-municipality-2"></div>
-            <h3>Schoolyard Depaving</h3>
-            <p>Municipality · 1,200 m² · unsealed play areas</p>
-          </article>
-          <article class="gallery-card" data-category="business">
-            <div class="gallery-thumb thumb-business-2"></div>
-            <h3>Office Roof Greening</h3>
-            <p>Business · 900 m² · extensive green roof + solar</p>
-          </article>
-          <article class="gallery-card" data-category="developer">
-            <div class="gallery-thumb thumb-developer-2"></div>
-            <h3>Mixed-Use Quarter</h3>
-            <p>Developer · 12,000 m² · cistern, green corridors</p>
-          </article>
-        </div>
-        <div class="ba-slider reveal" id="baSlider">
-          <div class="ba-layer ba-after"><span class="ba-label">After · sponge campus</span></div>
-          <div class="ba-layer ba-before"><span class="ba-label">Before · sealed parking</span></div>
-          <div class="ba-divider"></div>
-          <input type="range" id="baRange" min="0" max="100" value="50" aria-label="Compare before and after" />
-        </div>
-        <div class="project-grid">
-          <div class="reveal">
-            <h3>Planned measures</h3>
-            <table class="data-table">
-              <thead><tr><th>Measure</th><th>Scope</th></tr></thead>
-              <tbody>
-                <tr><td>Depaving &amp; permeable surfaces</td><td>2,000 m²</td></tr>
-                <tr><td>Green roof installation</td><td>1,500 m²</td></tr>
-                <tr><td>Rain gardens &amp; infiltration areas</td><td>500 m²</td></tr>
-                <tr><td>Rainwater storage</td><td>100 m³</td></tr>
-                <tr><td>Additional trees &amp; vegetation</td><td>1,000 m²</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <div class="reveal">
-            <h3>Illustrative financials</h3>
-            <table class="data-table">
-              <thead><tr><th>Item</th><th>Amount</th></tr></thead>
-              <tbody>
-                <tr><td>Estimated project costs</td><td>€700,000</td></tr>
-                <tr><td>Illustrative contract price</td><td>€780,000</td></tr>
-                <tr><td>Project contribution</td><td>€80,000</td></tr>
-                <tr><td>Annual maintenance contract</td><td>€18,000</td></tr>
-              </tbody>
-            </table>
-            <p class="note">Example project with illustrative planning assumptions — not a binding quotation or verified figure.</p>
-          </div>
-        </div>
-        <div class="benefit-cols reveal">
-          <div><h4>🌍 Ecological</h4><p>Improved rainwater retention, increased infiltration, more vegetation, better local microclimate.</p></div>
-          <div><h4>💶 Economic</h4><p>Potentially lower drinking water use for irrigation, improved property attractiveness, potentially reduced stormwater costs.</p></div>
-          <div><h4>📣 Corporate Image</h4><p>Visible, documented climate adaptation — credible sustainability communication without greenwashing.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ WHY US ============ -->
-    <section class="section section-alt" id="why-us">
-      <div class="container">
-        <p class="eyebrow reveal">Why Choose Us</p>
-        <h2 class="reveal">Ecological expertise + measurable impact</h2>
-        <div class="card-grid three">
-          <article class="card reveal">
-            <div class="card-icon">🤝</div>
-            <h3>All-in-One Solution</h3>
-            <p>Planning, implementation, maintenance and monitoring from one provider — no need to coordinate numerous contractors yourself.</p>
-          </article>
-          <article class="card reveal">
-            <div class="card-icon">🎯</div>
-            <h3>Tailor-Made Concepts</h3>
-            <p>Every project is adapted to the location, infrastructure, soil conditions and climate challenges. No one-size-fits-all solutions.</p>
-          </article>
-          <article class="card reveal">
-            <div class="card-icon">📊</div>
-            <h3>Measurable Impact</h3>
-            <p>We document rainwater retention and reuse, greened and unsealed areas, and runoff changes — transparently and verifiably.</p>
-          </article>
-        </div>
-        <blockquote class="reveal">
-          “We don't just build green spaces. We create long-term value for cities, businesses and future generations.”
-        </blockquote>
-      </div>
-    </section>
-
-    <!-- ============ TARGET GROUPS ============ -->
-    <section class="section" id="businesses">
-      <div class="container split">
-        <div class="split-text reveal">
-          <p class="eyebrow">For Businesses &amp; Developers — our focus</p>
-          <h2>Climate-resilient properties that pay off</h2>
-          <p>Companies and property developers are our main customers. We help you to:</p>
-          <ul class="check-list">
-            <li>Reduce water consumption for suitable applications</li>
-            <li>Strengthen long-term property value</li>
-            <li>Back up ESG &amp; sustainability reports with measurable, documented impact data</li>
-            <li>Communicate credible, verifiable environmental achievements</li>
-            <li>Transform campuses, offices, parking areas &amp; new districts</li>
-          </ul>
-        </div>
-        <div class="split-text reveal" id="municipalities">
-          <p class="eyebrow">For Municipalities</p>
-          <h2>Climate adaptation for public infrastructure</h2>
-          <p>Municipalities are responsible for resilient public spaces. We support you with:</p>
-          <ul class="check-list">
-            <li>Flood prevention &amp; stormwater management</li>
-            <li>Sustainable urban planning</li>
-            <li>Parks, schools, municipal buildings, streets &amp; squares</li>
-            <li>More efficient use of water resources</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CTA / CLIMATE CHECK ============ -->
-    <section class="cta-band" id="climate-check">
-      <div class="container cta-inner reveal">
-        <h2>The Urban Sponge Climate Check</h2>
-        <p>
-          Start with a free initial assessment of your property: surface sealing analysis,
-          rainwater management potential, green infrastructure suggestions and a preliminary project proposal.
-        </p>
-        <a href="#contact" class="btn btn-light">Start with your free Climate Check</a>
-      </div>
-    </section>
-
-    <!-- ============ ABOUT ============ -->
-    <section class="section" id="about">
-      <div class="container">
-        <p class="eyebrow reveal">About Us</p>
-        <h2 class="reveal">Mission, vision &amp; values</h2>
-        <div class="mission-grid">
-          <div class="reveal"><h3>🎯 Mission</h3><p>We transform urban spaces into climate-resilient environments through innovative water management, sustainable infrastructure and intelligent urban planning.</p></div>
-          <div class="reveal"><h3>🔭 Vision</h3><p>A future in which every city can absorb, store and reuse rainwater instead of wasting it — where the sponge city principle is an essential part of modern urban development.</p></div>
-          <div class="reveal"><h3>💚 Values</h3><p>Sustainability, innovation, responsibility, transparency and partnership — we document our environmental impact and communicate results honestly.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ FAQ ============ -->
-    <section class="section" id="faq">
-      <div class="container">
-        <p class="eyebrow reveal">FAQ</p>
-        <h2 class="reveal">Common questions</h2>
-        <div class="faq-list">
-          <details class="reveal">
-            <summary>How much does a sponge city project cost?</summary>
-            <p>It depends on the property and the selected measures. Our 10,000 m² example campus is estimated at €700,000 in direct costs. Every project starts with a free Climate Check, followed by a transparent, itemized quotation.</p>
-          </details>
-          <details class="reveal">
-            <summary>Are there public funding programs?</summary>
-            <p>Yes — many municipalities and federal states support climate adaptation measures, provided the project meets the eligibility requirements. We help you identify suitable programs, but our model does not depend on subsidies.</p>
-          </details>
-          <details class="reveal">
-            <summary>Who takes care of maintenance afterwards?</summary>
-            <p>We do. Long-term maintenance contracts cover green roofs, plants, rainwater systems and monitoring — so the measures keep working for decades, not just at handover.</p>
-          </details>
-          <details class="reveal">
-            <summary>Is every property suitable?</summary>
-            <p>Not every measure fits every site. That's why each project begins with a site assessment covering soil, drainage and sealing. If infiltration is not possible, we combine storage, evaporation and reuse instead.</p>
-          </details>
-          <details class="reveal">
-            <summary>How long does a project take?</summary>
-            <p>Typical projects run from the first assessment to completion in a few months, depending on scope and permits. The free Climate Check gives you a realistic timeline for your property.</p>
-          </details>
-          <details class="reveal">
-            <summary>Can we start with a small pilot project?</summary>
-            <p>Yes — a great way to start is a single measure such as a rain garden, a green roof section or a rainwater cistern. It delivers visible impact quickly, builds trust and can be expanded step by step.</p>
-          </details>
-          <details class="reveal">
-            <summary>How do you measure the environmental impact?</summary>
-            <p>We document rainwater retention and reuse, newly greened and unsealed areas, vegetation development and changes in surface runoff — transparently reported, so you can communicate real achievements.</p>
-          </details>
-          <details class="reveal">
-            <summary>Does it also work in winter and frost?</summary>
-            <p>Yes. Retention, storage and infiltration systems are designed frost-proof and below ground where needed. Vegetation is chosen for the local climate, and maintenance contracts include seasonal care.</p>
-          </details>
-          <details class="reveal">
-            <summary>Is using rainwater legal and safe?</summary>
-            <p>Yes, when planned correctly: collected rainwater is used only for suitable non-potable purposes such as irrigation, subject to technical and regulatory requirements. We handle the compliance checks during planning.</p>
-          </details>
-          <details class="reveal">
-            <summary>Do you also work with our architects and contractors?</summary>
-            <p>Gladly. We coordinate with architects, engineering offices and construction specialists, and we bring our own qualified team and specialist partners — one coordinator for the whole project.</p>
-          </details>
-          <details class="reveal">
-            <summary>What is the difference to a conventional landscaping company?</summary>
-            <p>We don't just plant greenery — we design the whole water balance of your property: retention, infiltration, storage, evaporation and reuse, planned, implemented, maintained and measured by one provider.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CONTACT ============ -->
-    <section class="section section-alt" id="contact">
-      <div class="container contact-grid">
-        <div class="reveal">
-          <p class="eyebrow">Contact</p>
-          <h2>Let's make your city a sponge.</h2>
-          <p>Tell us about your property or project — we'll get back to you with next steps for your free Climate Check.</p>
-          <ul class="contact-list">
-            <li>📧 hello@theurbansponge.example</li>
-            <li>📍 Berlin, Germany</li>
-          </ul>
-        </div>
-        <form class="contact-form reveal" id="contactForm" novalidate>
-          <label>Name<input type="text" name="name" required placeholder="Your name" /></label>
-          <label>Email<input type="email" name="email" required placeholder="you@company.com" /></label>
-          <label>I am a…
-            <select name="type">
-              <option>Municipality / local government</option>
-              <option>Company / corporation</option>
-              <option>Property developer / real estate</option>
-              <option>Other</option>
-            </select>
-          </label>
-          <label>Message<textarea name="message" rows="4" required placeholder="Tell us about your property or project…"></textarea></label>
-          <button type="submit" class="btn btn-primary">Request Climate Check</button>
-          <p class="form-success" id="formSuccess" hidden>Thank you! We'll be in touch shortly. 💧</p>
-        </form>
-      </div>
-    </section>
   </main>
 
-  <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a href="#home" class="brand">
+      <a href="index.html" class="brand">
         <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
           <path d="M24 4C24 4 8 22 8 32a16 16 0 0 0 32 0C40 22 24 4 24 4Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
           <path d="M16 32a8 8 0 0 0 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>

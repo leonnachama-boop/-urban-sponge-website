@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Sponge City — The Urban Sponge</title>
+  <meta name="description" content="The Urban Sponge is a full-service climate adaptation company. We plan, implement and maintain sponge city solutions for municipalities, companies and property developers." />
+  <meta property="og:title" content="The Urban Sponge — Turning cities into sponges." />
+  <meta property="og:description" content="Full-service climate adaptation: we plan, implement and maintain sponge city solutions for municipalities, companies and property developers." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://leonnachama-boop.github.io/-urban-sponge-website/" />
+  <meta property="og:image" content="https://leonnachama-boop.github.io/-urban-sponge-website/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Urban Sponge — Turning cities into sponges." />
+  <meta name="twitter:description" content="Full-service climate adaptation: sponge city solutions from one provider." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="index.html" class="brand">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 4C24 4 8 22 8 32a16 16 0 0 0 32 0C40 22 24 4 24 4Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M16 32a8 8 0 0 0 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">The Urban <em>Sponge</em></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sponge-city.html" class="active">The Sponge City</a></li>
+        <li><a href="solutions.html">Our Solutions</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="customers.html">Customers</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="btn btn-primary btn-small">Free Climate Check</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+<!-- ============ SPONGE CITY PRINCIPLE ============ -->
+    <section class="section section-alt" id="sponge-city">
+      <div class="container">
+        <p class="eyebrow reveal">Our Solution</p>
+        <h2 class="reveal">The Sponge City Principle</h2>
+        <p class="section-lead reveal">
+          A sponge city works like a natural sponge: it absorbs, stores, filters, infiltrates
+          and releases rainwater through natural and technical systems — instead of draining it away.
+        </p>
+        <div class="principles">
+          <button class="principle reveal is-active" data-principle="retention">
+            <span class="principle-num">1</span><span class="principle-name">Retention</span>
+          </button>
+          <button class="principle reveal" data-principle="infiltration">
+            <span class="principle-num">2</span><span class="principle-name">Infiltration</span>
+          </button>
+          <button class="principle reveal" data-principle="storage">
+            <span class="principle-num">3</span><span class="principle-name">Storage</span>
+          </button>
+          <button class="principle reveal" data-principle="evaporation">
+            <span class="principle-num">4</span><span class="principle-name">Evaporation</span>
+          </button>
+          <button class="principle reveal" data-principle="reuse">
+            <span class="principle-num">5</span><span class="principle-name">Reuse</span>
+          </button>
+        </div>
+        <div class="principle-detail reveal" id="principleDetail">
+          <h3 id="principleTitle">Retention</h3>
+          <p id="principleText">Rainwater is temporarily retained on site instead of being drained away immediately — reducing peak loads on drainage systems.</p>
+        </div>
+      </div>
+    </section>
+
+<!-- ============ INTERACTIVE CITY ILLUSTRATION ============ -->
+    <section class="section" id="explore">
+      <div class="container">
+        <p class="eyebrow reveal">Interactive</p>
+        <h2 class="reveal">Explore the sponge city</h2>
+        <p class="section-lead reveal">
+          Click the + markers on the city illustration to discover how rainwater is
+          retained, infiltrated, stored and reused — street by street.
+        </p>
+        <div class="city-scene reveal">
+          <svg viewBox="0 0 900 440" role="img" aria-label="Illustrated city cross-section with sponge city measures" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#e2f4fb"/>
+                <stop offset="1" stop-color="#f7faf8"/>
+              </linearGradient>
+              <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#8a6f55"/>
+                <stop offset="1" stop-color="#6b543e"/>
+              </linearGradient>
+            </defs>
+            <!-- sky -->
+            <rect x="0" y="0" width="900" height="302" fill="url(#sky)"/>
+            <circle cx="790" cy="58" r="30" fill="#ffd66b"/>
+            <g fill="#ffffff" opacity="0.9">
+              <ellipse cx="150" cy="58" rx="46" ry="18"/>
+              <ellipse cx="185" cy="48" rx="34" ry="15"/>
+              <ellipse cx="118" cy="48" rx="28" ry="13"/>
+            </g>
+            <g class="rain-lines" stroke="#2fa8dd" stroke-width="2.5" stroke-linecap="round" opacity="0.75">
+              <line class="rain-line" x1="120" y1="82" x2="120" y2="96"/>
+              <line class="rain-line" x1="150" y1="88" x2="150" y2="102" style="animation-delay:.2s"/>
+              <line class="rain-line" x1="180" y1="82" x2="180" y2="96" style="animation-delay:.45s"/>
+              <line class="rain-line" x1="210" y1="90" x2="210" y2="104" style="animation-delay:.1s"/>
+              <line class="rain-line" x1="240" y1="84" x2="240" y2="98" style="animation-delay:.6s"/>
+            </g>
+            <!-- ground -->
+            <rect x="0" y="300" width="900" height="140" fill="url(#soil)"/>
+            <rect x="0" y="300" width="900" height="16" fill="#1e6b4f"/>
+            <!-- building A with green roof -->
+            <rect x="60" y="152" width="180" height="148" fill="#d8e6df" stroke="#0d3b2e" stroke-width="2"/>
+            <rect x="60" y="138" width="180" height="16" rx="3" fill="#1e6b4f"/>
+            <g stroke="#8fd6a4" stroke-width="3" stroke-linecap="round">
+              <line x1="80" y1="138" x2="80" y2="128"/><line x1="110" y1="138" x2="110" y2="126"/>
+              <line x1="140" y1="138" x2="140" y2="129"/><line x1="170" y1="138" x2="170" y2="125"/>
+              <line x1="200" y1="138" x2="200" y2="128"/><line x1="225" y1="138" x2="225" y2="126"/>
+            </g>
+            <g fill="#ffffff" stroke="#0d3b2e" stroke-width="1.5">
+              <rect x="80" y="170" width="26" height="30"/><rect x="126" y="170" width="26" height="30"/><rect x="172" y="170" width="26" height="30"/>
+              <rect x="80" y="216" width="26" height="30"/><rect x="126" y="216" width="26" height="30"/><rect x="172" y="216" width="26" height="30"/>
+              <rect x="80" y="262" width="26" height="30"/><rect x="126" y="262" width="26" height="30"/><rect x="172" y="262" width="26" height="30"/>
+            </g>
+            <!-- building B with downpipe to cistern -->
+            <rect x="300" y="112" width="150" height="188" fill="#cfe0ea" stroke="#0d3b2e" stroke-width="2"/>
+            <rect x="300" y="104" width="150" height="10" rx="3" fill="#9aa5ad"/>
+            <g fill="#ffffff" stroke="#0d3b2e" stroke-width="1.5">
+              <rect x="318" y="128" width="26" height="30"/><rect x="364" y="128" width="26" height="30"/><rect x="410" y="128" width="26" height="30"/>
+              <rect x="318" y="176" width="26" height="30"/><rect x="364" y="176" width="26" height="30"/><rect x="410" y="176" width="26" height="30"/>
+              <rect x="318" y="224" width="26" height="30"/><rect x="364" y="224" width="26" height="30"/><rect x="410" y="224" width="26" height="30"/>
+            </g>
+            <path d="M 452 112 L 452 300 L 378 300 L 378 358" fill="none" stroke="#1b7fb0" stroke-width="6" stroke-linecap="round"/>
+            <!-- building C -->
+            <rect x="560" y="162" width="170" height="138" fill="#e8ded2" stroke="#0d3b2e" stroke-width="2"/>
+            <rect x="560" y="154" width="170" height="10" rx="3" fill="#9aa5ad"/>
+            <g fill="#ffffff" stroke="#0d3b2e" stroke-width="1.5">
+              <rect x="578" y="180" width="26" height="30"/><rect x="624" y="180" width="26" height="30"/><rect x="680" y="180" width="26" height="30"/>
+              <rect x="578" y="228" width="26" height="30"/><rect x="624" y="228" width="26" height="30"/><rect x="680" y="228" width="26" height="30"/>
+            </g>
+            <!-- street: asphalt + permeable section -->
+            <rect x="470" y="300" width="270" height="26" fill="#9aa5ad"/>
+            <rect x="480" y="300" width="130" height="26" fill="#b9c6bd" stroke="#1e6b4f" stroke-width="1.5" stroke-dasharray="6 4"/>
+            <!-- runoff arrow from street into swale -->
+            <path d="M 455 306 C 445 312, 440 316, 432 318" fill="none" stroke="#2fa8dd" stroke-width="3" stroke-dasharray="5 4" marker-end="none"/>
+            <!-- rain garden / swale -->
+            <path d="M 380 316 Q 430 336 480 316 L 480 322 Q 430 344 380 322 Z" fill="#4d8f6a"/>
+            <g stroke="#8fd6a4" stroke-width="3" stroke-linecap="round">
+              <line x1="400" y1="318" x2="398" y2="308"/><line x1="418" y1="321" x2="418" y2="310"/>
+              <line x1="436" y1="322" x2="438" y2="311"/><line x1="454" y1="320" x2="456" y2="310"/>
+            </g>
+            <!-- tree with enlarged tree pit -->
+            <rect x="742" y="252" width="12" height="52" fill="#6b543e"/>
+            <circle cx="748" cy="232" r="30" fill="#1e6b4f"/>
+            <circle cx="726" cy="244" r="18" fill="#2e8b62"/>
+            <circle cx="770" cy="246" r="16" fill="#2e8b62"/>
+            <rect x="726" y="298" width="46" height="10" rx="4" fill="#4d8f6a"/>
+            <!-- underground cistern + overflow -->
+            <rect x="330" y="358" width="96" height="52" rx="10" fill="#2fa8dd" opacity="0.9" stroke="#1b7fb0" stroke-width="2"/>
+            <path d="M 426 384 L 452 384 L 452 330" fill="none" stroke="#1b7fb0" stroke-width="5" stroke-dasharray="7 5"/>
+            <path d="M 452 330 C 452 322, 446 318, 436 317" fill="none" stroke="#2fa8dd" stroke-width="3" stroke-dasharray="4 4"/>
+            <!-- sewer pipe -->
+            <rect x="620" y="396" width="260" height="30" rx="15" fill="#6b7f8a"/>
+            <line x1="640" y1="411" x2="860" y2="411" stroke="#9fb3bd" stroke-width="4" stroke-dasharray="14 10"/>
+            <!-- facade greening on building C -->
+            <g fill="#2e8b62" opacity="0.9">
+              <ellipse cx="600" cy="200" rx="7" ry="12"/><ellipse cx="615" cy="235" rx="7" ry="12"/>
+              <ellipse cx="600" cy="268" rx="7" ry="12"/><ellipse cx="700" cy="205" rx="7" ry="12"/>
+              <ellipse cx="712" cy="245" rx="7" ry="12"/><ellipse cx="700" cy="275" rx="7" ry="12"/>
+            </g>
+            <!-- rain barrel next to downpipe -->
+            <rect x="458" y="284" width="20" height="18" rx="4" fill="#8a6f55" stroke="#6b543e" stroke-width="1.5"/>
+            <path d="M 452 288 L 452 300" stroke="#1b7fb0" stroke-width="4" fill="none"/>
+          </svg>
+          <button class="hotspot" data-spot="greenroof" style="left:16%;top:29%" aria-label="Green roof">+</button>
+          <button class="hotspot" data-spot="cistern" style="left:42%;top:87%" aria-label="Cistern and rainwater storage">+</button>
+          <button class="hotspot" data-spot="swale" style="left:48%;top:72%" aria-label="Rain garden and swale">+</button>
+          <button class="hotspot" data-spot="street" style="left:60%;top:70%" aria-label="Permeable pavement">+</button>
+          <button class="hotspot" data-spot="tree" style="left:83%;top:52%" aria-label="Street trees">+</button>
+          <button class="hotspot" data-spot="sewer" style="left:84%;top:92%" aria-label="Conventional sewer system">+</button>
+          <button class="hotspot" data-spot="facade" style="left:71%;top:60%" aria-label="Facade greening">+</button>
+          <button class="hotspot" data-spot="barrel" style="left:51%;top:67%" aria-label="Rain barrel">+</button>
+        </div>
+        <div class="city-detail reveal" id="cityDetail">
+          <h3 id="cityTitle">Pick a + marker</h3>
+          <p id="cityText">Tap any marker on the illustration to see what that sponge city measure does — and how it keeps rainwater in the city instead of draining it away.</p>
+          <a href="solutions.html" class="text-link">See how we implement these measures →</a>
+        </div>
+      </div>
+    </section>
+
+<!-- ============ VIDEO ============ -->
+    <section class="section section-alt" id="video">
+      <div class="container">
+        <p class="eyebrow reveal">Watch</p>
+        <h2 class="reveal">From downspout to sponge</h2>
+        <p class="section-lead reveal">
+          This is what happens today: a conventional downspout lets rainwater run straight into the
+          sewer. Our sponge city measures keep it in the city instead — retained, infiltrated,
+          stored and reused, like the cistern in the illustration above.
+        </p>
+        <div class="video-frame reveal">
+          <video controls autoplay muted loop playsinline preload="metadata">
+            <source src="assets/sponge-city.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="brand">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 4C24 4 8 22 8 32a16 16 0 0 0 32 0C40 22 24 4 24 4Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M16 32a8 8 0 0 0 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">The Urban <em>Sponge</em></span>
+      </a>
+      <p class="slogan">Turning cities into sponges.</p>
+      <p class="tagline">Don't just adapt to climate change. Shape the future.</p>
+      <div class="social-links">
+        <a href="https://instagram.com/theurbansponge" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2m0-2.2C8.7 0 8.3 0 7 .1 5.8.1 4.9.3 4.1.6c-.8.3-1.5.7-2.2 1.4C1.3 2.7.9 3.4.6 4.1.3 4.9.1 5.8.1 7 0 8.3 0 8.7 0 12s0 3.7.1 5c0 1.2.2 2.1.5 2.9.3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.8.3 1.7.5 2.9.5 1.3.1 1.7.1 5 .1s3.7 0 5-.1c1.2 0 2.1-.2 2.9-.5.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.8.5-1.7.5-2.9.1-1.3.1-1.7.1-5s0-3.7-.1-5c0-1.2-.2-2.1-.5-2.9-.3-.8-.7-1.5-1.4-2.2C21.4 1.3 20.7.9 19.9.6c-.8-.3-1.7-.5-2.9-.5C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm7.8-10.4a1.4 1.4 0 1 1-2.9 0 1.4 1.4 0 0 1 2.9 0z"/></svg>
+        </a>
+        <a href="https://linkedin.com/company/the-urban-sponge" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.9-3-1.9 0-2.1 1.4-2.1 2.9v5.7H9.2V9h3.4v1.6h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.3zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 1 .8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7c0-1-.8-1.7-1.8-1.7z"/></svg>
+        </a>
+        <a href="https://tiktok.com/@theurbansponge" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg viewBox="0 0 24 24"><path d="M19.6 6.7a5 5 0 0 1-3.5-4.2V2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.3 6.3 0 1 0 5.4 6.2V8.9a8.3 8.3 0 0 0 4.4 1.3V6.8c-.3 0-.7-.1-.9-.1z"/></svg>
+        </a>
+      </div>
+      <p class="copyright">© <span id="year"></span> The Urban Sponge. Full-service climate adaptation — planning, implementation, maintenance &amp; monitoring.</p>
+    </div>
+  </footer>
+
+  <!-- ============ AI ASSISTANT (rule-based chat widget) ============ -->
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-panel" id="chatPanel">
+      <div class="chat-header">
+        <strong>Sponge Assistant</strong>
+        <span class="chat-status">online · answers instantly</span>
+        <button class="chat-close" id="chatClose" aria-label="Close chat">×</button>
+      </div>
+      <div class="chat-messages" id="chatMessages"></div>
+      <div class="chat-chips" id="chatChips">
+        <button data-q="How does the free Climate Check work?">Free Climate Check</button>
+        <button data-q="What services do you offer?">Our services</button>
+        <button data-q="How much does a project cost?">Costs &amp; funding</button>
+        <button data-q="How can I contact you?">Contact</button>
+      </div>
+      <form class="chat-input" id="chatForm">
+        <input type="text" id="chatText" placeholder="Ask about sponge cities, prices, services…" autocomplete="off" />
+        <button type="submit" aria-label="Send">➤</button>
+      </form>
+    </div>
+    <button class="chat-fab" id="chatFab" aria-label="Open chat assistant">💬</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
