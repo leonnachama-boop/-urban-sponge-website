@@ -147,20 +147,13 @@
   var cityTitle = document.getElementById("cityTitle");
   var cityText = document.getElementById("cityText");
   hotspots.forEach(function (hs) {
-    function activate() {
+    hs.addEventListener("click", function () {
       hotspots.forEach(function (h) { h.classList.remove("is-active"); });
       hs.classList.add("is-active");
       var data = cityData[hs.getAttribute("data-spot")];
       if (data) {
         cityTitle.textContent = data.title;
         cityText.textContent = data.text;
-      }
-    }
-    hs.addEventListener("click", activate);
-    hs.addEventListener("keydown", function (e) {
-      if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        activate();
       }
     });
   });

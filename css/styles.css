@@ -453,38 +453,39 @@ blockquote::before { content: "“"; display: block; font-size: 3.4rem; color: v
   to   { transform: translateY(14px); opacity: 0; }
 }
 
-.hotspot { cursor: pointer; outline: none; pointer-events: all; }
-.hotspot .hs-dot {
-  fill: var(--blue);
-  stroke: var(--white);
-  stroke-width: 3;
-  transition: fill 0.2s ease;
-}
-.hotspot .hs-plus {
-  fill: var(--white);
+.hotspot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  border: 3px solid var(--white);
+  background: var(--blue);
+  color: var(--white);
   font-family: var(--font-head);
-  font-size: 20px;
-  font-weight: 700;
-  text-anchor: middle;
+  font-size: 1.25rem; font-weight: 700; line-height: 1;
+  display: grid; place-items: center;
+  padding: 0 0 2px 0;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(8, 42, 32, 0.35);
+  transition: background 0.2s ease, transform 0.2s ease;
+  z-index: 3;
+}
+.hotspot:hover { transform: translate(-50%, -50%) scale(1.12); }
+.hotspot::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 2px solid var(--blue);
+  animation: pulse 2s ease-out infinite;
   pointer-events: none;
 }
-.hotspot .hs-ring {
-  fill: none;
-  stroke: var(--blue);
-  stroke-width: 2;
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: hsPulse 2s ease-out infinite;
-  pointer-events: none;
-}
-@keyframes hsPulse {
+@keyframes pulse {
   0% { transform: scale(1); opacity: 0.9; }
-  100% { transform: scale(2.1); opacity: 0; }
+  100% { transform: scale(2); opacity: 0; }
 }
-.hotspot:hover .hs-dot,
-.hotspot:focus-visible .hs-dot { fill: var(--blue-deep); }
-.hotspot.is-active .hs-dot { fill: var(--green-dark); }
-.hotspot.is-active .hs-ring { stroke: var(--green-dark); }
+.hotspot.is-active { background: var(--green-dark); }
+.hotspot.is-active::after { border-color: var(--green-dark); }
 
 .city-detail {
   margin-top: 1.4rem;
@@ -498,12 +499,6 @@ blockquote::before { content: "“"; display: block; font-size: 3.4rem; color: v
 .city-detail h3 { color: var(--blue-deep); }
 .city-detail p { color: var(--muted); }
 .text-link { font-weight: 600; font-size: 0.92rem; }
-
-@media (max-width: 700px) {
-  .city-scene { overflow-x: auto; }
-  .city-scene svg { min-width: 620px; }
-}
-
 /* ---------- Social links ---------- */
 .social-links { display: flex; gap: 1rem; margin-top: 0.6rem; }
 .social-links a {
