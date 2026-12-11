@@ -507,3 +507,13 @@ blockquote::before { content: "“"; display: block; font-size: 3.4rem; color: v
 }
 .social-links a:hover { color: var(--green-light); transform: translateY(-2px); }
 .social-links svg { width: 26px; height: 26px; fill: currentColor; }
+
+/* ---------- Video ---------- */
+.video-frame {
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  background: #0b0f0d;
+  max-width: 900px;
+}
+.video-frame video { width: 100%; display: block; aspect-ratio: 16 / 9; }
