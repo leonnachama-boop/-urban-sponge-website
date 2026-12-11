@@ -551,13 +551,16 @@ blockquote::before { content: "“"; display: block; font-size: 3.4rem; color: v
 }
 .gallery-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
 .gallery-card.hidden { display: none; }
-.gallery-thumb { height: 130px; }
-.thumb-business { background: linear-gradient(135deg, #0d3b2e, #2fa8dd); }
-.thumb-business-2 { background: linear-gradient(135deg, #1e6b4f, #8fd6a4); }
-.thumb-municipality { background: linear-gradient(135deg, #2fa8dd, #e2f4fb); }
-.thumb-municipality-2 { background: linear-gradient(135deg, #1b7fb0, #8fd6a4); }
-.thumb-developer { background: linear-gradient(135deg, #6b543e, #8fd6a4); }
-.thumb-developer-2 { background: linear-gradient(135deg, #0d3b2e, #2e8b62); }
+.gallery-thumb { height: 150px; background-size: cover; background-position: center; }
+.thumb-business, .thumb-business-2 {
+  background-image: url("../assets/gallery-roof.jpg"), linear-gradient(135deg, #0d3b2e, #2fa8dd);
+}
+.thumb-municipality, .thumb-municipality-2 {
+  background-image: url("../assets/gallery-park.jpg"), linear-gradient(135deg, #2fa8dd, #e2f4fb);
+}
+.thumb-developer, .thumb-developer-2 {
+  background-image: url("../assets/gallery-district.jpg"), linear-gradient(135deg, #6b543e, #8fd6a4);
+}
 .gallery-card h3 { padding: 1rem 1.2rem 0.2rem; font-size: 1.02rem; }
 .gallery-card p { padding: 0 1.2rem 1.1rem; color: var(--muted); font-size: 0.86rem; }
 
