@@ -241,6 +241,83 @@
     form.reset();
   });
 
+  /* Rule-based chat assistant (fully client-side, no external API) */
+  var chatFab = document.getElementById("chatFab");
+  var chatPanel = document.getElementById("chatPanel");
+  var chatClose = document.getElementById("chatClose");
+  var chatForm = document.getElementById("chatForm");
+  var chatText = document.getElementById("chatText");
+  var chatMessages = document.getElementById("chatMessages");
+  var chatChips = document.getElementById("chatChips");
+
+  var botRules = [
+    { keys: ["climate check", "check", "erstgespräch", "erstberatung", "assessment"],
+      answer: "The Climate Check is our free initial assessment of your property: surface sealing analysis, rainwater potential, green infrastructure suggestions and a preliminary proposal. Scroll to the contact form and request it — detailed planning is charged separately afterwards." },
+    { keys: ["cost", "price", "expensive", "€", "euro", "kosten", "preis", "teuer", "budget"],
+      answer: "Costs depend on the property and measures. Our fictional 10,000 m² reference campus is estimated at €700,000 direct costs (€780,000 contract price) plus an €18,000/year maintenance contract. Financing options: own capital, bank loan, or public funding programs where eligible." },
+    { keys: ["service", "solution", "offer", "green roof", "rain garden", "bioswale", "harvest", "permeable", "depaving", "tree", "leistung", "angebot", "dach", "garten"],
+      answer: "We are a full-service provider with five categories: green roofs, rain gardens & bioswales, rainwater harvesting, permeable surfaces & depaving, and urban green infrastructure. We handle everything from site assessment to maintenance and monitoring." },
+    { keys: ["municipality", "municipalities", "city", "cities", "kommune", "stadt", "staat", "public"],
+      answer: "Municipalities are one of our target groups: flood prevention, stormwater management, sustainable urban planning for parks, schools, streets and public squares. See the 'For Municipalities' section." },
+    { keys: ["compan", "business", "firm", "developer", "real estate", "firma", "unternehmen", "immobilie"],
+      answer: "Our main focus is businesses and property developers: climate-resilient campuses, reduced water consumption, long-term property value and measurable impact data for your ESG and sustainability reports. See 'For Businesses & Developers'." },
+    { keys: ["maintenance", "care", "monitoring", "wartung", "pflege"],
+      answer: "We offer long-term maintenance contracts: green roof care, plant and tree care, rainwater system inspections and documented environmental monitoring — so your project keeps performing for decades." },
+    { keys: ["contact", "email", "phone", "reach", "kontakt", "mail", "telefon", "adresse"],
+      answer: "You can reach us via the contact form at the bottom of this page (request a free Climate Check) or at hello@theurbansponge.example. We are based in Berlin, Germany." },
+    { keys: ["video", "watch", "film", "regenrinne", "downspout"],
+      answer: "Scroll to the 'From downspout to sponge' section — the video shows a conventional downspout draining rainwater straight into the sewer, and explains how sponge city measures keep the water in the city instead." },
+    { keys: ["hello", "hi", "hey", "hallo", "guten", "moin", "servus", "help", "hilfe"],
+      answer: "Hello! 👋 I'm the Sponge Assistant. Ask me about our services, the free Climate Check, costs and funding, maintenance — or pick one of the quick questions below." },
+    { keys: ["thank", "danke", "thanks", "super", "toll", "great"],
+      answer: "You're welcome! 💧 If you want to take the next step, request your free Climate Check via the contact form below." },
+    { keys: ["who", "about", "company", "team", "wer", "firma", "über uns"],
+      answer: "The Urban Sponge is a full-service climate adaptation company: 'Turning cities into sponges.' We plan, implement and maintain sponge city solutions — from one provider, with measurable impact. See the 'About Us' section." }
+  ];
+  var fallback = "Good question! I can help with: our services, the free Climate Check, costs & funding, maintenance, target groups and contact. Or scroll to the FAQ section for details — and use the contact form to request your free Climate Check. 💧";
+
+  function addMsg(text, who) {
+    var div = document.createElement("div");
+    div.className = "chat-msg " + who;
+    div.textContent = text;
+    chatMessages.appendChild(div);
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+  }
+  function botAnswer(question) {
+    var q = question.toLowerCase();
+    for (var i = 0; i < botRules.length; i++) {
+      var rule = botRules[i];
+      for (var k = 0; k < rule.keys.length; k++) {
+        if (q.indexOf(rule.keys[k]) !== -1) { return rule.answer; }
+      }
+    }
+    return fallback;
+  }
+  function sendChat(text) {
+    if (!text.trim()) { return; }
+    addMsg(text, "user");
+    setTimeout(function () { addMsg(botAnswer(text), "bot"); }, 350);
+  }
+  if (chatFab) {
+    chatFab.addEventListener("click", function () {
+      var opening = chatPanel.hidden;
+      chatPanel.hidden = !opening;
+      if (opening && chatMessages.children.length === 0) {
+        addMsg("Hi! 👋 I'm the Sponge Assistant. Ask me anything about The Urban Sponge — services, free Climate Check, costs, projects…", "bot");
+      }
+      if (opening) { chatText.focus(); }
+    });
+    chatClose.addEventListener("click", function () { chatPanel.hidden = true; });
+    chatForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      sendChat(chatText.value);
+      chatText.value = "";
+    });
+    chatChips.addEventListener("click", function (e) {
+      if (e.target.tagName === "BUTTON") { sendChat(e.target.getAttribute("data-q")); }
+    });
+  }
+
   /* Footer year */
   document.getElementById("year").textContent = new Date().getFullYear();
 })();
