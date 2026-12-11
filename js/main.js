@@ -300,14 +300,14 @@
   }
   if (chatFab) {
     chatFab.addEventListener("click", function () {
-      var opening = chatPanel.hidden;
-      chatPanel.hidden = !opening;
+      var opening = !chatPanel.classList.contains("is-open");
+      chatPanel.classList.toggle("is-open", opening);
       if (opening && chatMessages.children.length === 0) {
         addMsg("Hi! 👋 I'm the Sponge Assistant. Ask me anything about The Urban Sponge — services, free Climate Check, costs, projects…", "bot");
       }
       if (opening) { chatText.focus(); }
     });
-    chatClose.addEventListener("click", function () { chatPanel.hidden = true; });
+    chatClose.addEventListener("click", function () { chatPanel.classList.remove("is-open"); });
     chatForm.addEventListener("submit", function (e) {
       e.preventDefault();
       sendChat(chatText.value);

@@ -684,10 +684,11 @@ blockquote::before { content: "“"; display: block; font-size: 3.4rem; color: v
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   overflow: hidden;
-  display: flex;
+  display: none;
   flex-direction: column;
   max-height: min(480px, calc(100vh - 8rem));
 }
+.chat-panel.is-open { display: flex; }
 .chat-header {
   background: var(--green-dark);
   color: var(--white);
