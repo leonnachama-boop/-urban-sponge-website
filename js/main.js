@@ -228,18 +228,20 @@
     }
   }
 
-  /* Contact form (demo handling) */
+  /* Contact form (demo handling) — only exists on contact.html */
   var form = document.getElementById("contactForm");
   var success = document.getElementById("formSuccess");
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    if (!form.checkValidity()) {
-      form.reportValidity();
-      return;
-    }
-    success.hidden = false;
-    form.reset();
-  });
+  if (form && success) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+      success.hidden = false;
+      form.reset();
+    });
+  }
 
   /* Rule-based chat assistant (fully client-side, no external API) */
   var chatFab = document.getElementById("chatFab");

@@ -771,3 +771,26 @@ blockquote::before { content: "“"; display: block; font-size: 3.4rem; color: v
 /* ---------- Active nav item (multi-page) ---------- */
 .nav-links a.active { color: var(--green-light); font-weight: 700; }
 .site-header.scrolled .nav-links a.active { color: var(--blue-deep); }
+
+/* ---------- Header contrast fix (multi-page) ---------- */
+.site-header {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(13, 59, 46, 0.08);
+  padding: 0.6rem 0;
+}
+.site-header .brand { color: var(--green-dark); }
+.site-header .brand-name em { color: var(--blue); }
+.site-header .nav-links a:not(.btn) { color: var(--ink); }
+.site-header .nav-toggle span { background: var(--green-dark); }
+/* only on the dark hero (home) the header starts transparent */
+.site-header.on-dark:not(.scrolled) {
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  padding: 1rem 0;
+}
+.site-header.on-dark:not(.scrolled) .brand { color: var(--white); }
+.site-header.on-dark:not(.scrolled) .brand-name em { color: var(--green-light); }
+.site-header.on-dark:not(.scrolled) .nav-links a:not(.btn) { color: rgba(255, 255, 255, 0.92); }
+.site-header.on-dark:not(.scrolled) .nav-toggle span { background: var(--white); }
