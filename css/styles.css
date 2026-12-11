@@ -503,3 +503,12 @@ blockquote::before { content: "“"; display: block; font-size: 3.4rem; color: v
   .city-scene { overflow-x: auto; }
   .city-scene svg { min-width: 620px; }
 }
+
+/* ---------- Social links ---------- */
+.social-links { display: flex; gap: 1rem; margin-top: 0.6rem; }
+.social-links a {
+  color: rgba(255, 255, 255, 0.75);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+.social-links a:hover { color: var(--green-light); transform: translateY(-2px); }
+.social-links svg { width: 26px; height: 26px; fill: currentColor; }
