@@ -436,3 +436,66 @@ blockquote::before { content: "“"; display: block; font-size: 3.4rem; color: v
   .reveal { opacity: 1; transform: none; }
   html { scroll-behavior: auto; }
 }
+
+/* ---------- Interactive city illustration ---------- */
+.city-scene {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(13, 59, 46, 0.1);
+}
+.city-scene svg { width: 100%; height: auto; display: block; }
+
+.rain-line { animation: rainmove 0.9s linear infinite; }
+@keyframes rainmove {
+  from { transform: translateY(0); opacity: 0.75; }
+  to   { transform: translateY(14px); opacity: 0; }
+}
+
+.hotspot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  border: 3px solid var(--white);
+  background: var(--blue);
+  color: var(--white);
+  font-family: var(--font-head);
+  font-size: 1.25rem; font-weight: 700; line-height: 1;
+  display: grid; place-items: center;
+  padding: 0 0 2px 0;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(8, 42, 32, 0.35);
+  transition: background 0.2s ease, transform 0.2s ease;
+  z-index: 3;
+}
+.hotspot:hover { transform: translate(-50%, -50%) scale(1.12); }
+.hotspot::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 2px solid var(--blue);
+  animation: pulse 2s ease-out infinite;
+  pointer-events: none;
+}
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 0.9; }
+  100% { transform: scale(2); opacity: 0; }
+}
+.hotspot.is-active { background: var(--green-dark); }
+.hotspot.is-active::after { border-color: var(--green-dark); }
+
+.city-detail {
+  margin-top: 1.4rem;
+  background: var(--white);
+  border-left: 5px solid var(--green-light);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 1.6rem 1.8rem;
+  box-shadow: var(--shadow-soft);
+  max-width: 720px;
+}
+.city-detail h3 { color: var(--blue-deep); }
+.city-detail p { color: var(--muted); }
+.text-link { font-weight: 600; font-size: 0.92rem; }

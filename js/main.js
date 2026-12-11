@@ -116,6 +116,48 @@
     });
   });
 
+  /* Interactive city illustration (+ hotspots) */
+  var cityData = {
+    greenroof: {
+      title: "Green Roof",
+      text: "Extensive and intensive green roofs retain rainwater on the roof, cool the building through evaporation and create new green space in the city. We plan and install them on commercial, residential and public buildings."
+    },
+    cistern: {
+      title: "Cistern & Rainwater Reuse",
+      text: "Downpipes lead rainwater into an underground cistern. The stored water is reused for irrigation and other non-potable applications — and an overflow lets surplus water infiltrate locally instead of entering the sewer."
+    },
+    swale: {
+      title: "Rain Garden / Swale",
+      text: "Planted depressions collect runoff from streets and roofs, temporarily store it and let it slowly infiltrate. The topsoil filters pollutants while reducing local flood risk."
+    },
+    street: {
+      title: "Permeable Pavement & Depaving",
+      text: "Permeable pavers, gravel surfaces and unsealed areas replace asphalt and concrete, letting rainwater seep into the ground instead of running off into the sewer."
+    },
+    tree: {
+      title: "Street Trees with Enlarged Tree Pits",
+      text: "Trees with larger, unsealed root zones store rainwater, provide shade and evaporative cooling — reducing urban heat islands and improving air quality."
+    },
+    sewer: {
+      title: "The Conventional Sewer",
+      text: "Without sponge city measures, rainwater is drained away as fast as possible. During heavy rainfall the sewer system overflows — that's exactly what the sponge city principle prevents."
+    }
+  };
+  var hotspots = document.querySelectorAll(".hotspot");
+  var cityTitle = document.getElementById("cityTitle");
+  var cityText = document.getElementById("cityText");
+  hotspots.forEach(function (hs) {
+    hs.addEventListener("click", function () {
+      hotspots.forEach(function (h) { h.classList.remove("is-active"); });
+      hs.classList.add("is-active");
+      var data = cityData[hs.getAttribute("data-spot")];
+      if (data) {
+        cityTitle.textContent = data.title;
+        cityText.textContent = data.text;
+      }
+    });
+  });
+
   /* Decorative hero rain */
   var rain = document.getElementById("rain");
   if (rain && window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
