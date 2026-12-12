@@ -1013,3 +1013,57 @@ html:not(.js) .reveal { opacity: 1 !important; transform: none !important; }
   .video-frame { max-width: 1080px; }
   .chat-panel { width: 380px; max-height: 560px; }
 }
+
+/* ============================================================
+   SMOOTHER TRANSITIONS (global motion polish)
+   ============================================================ */
+:root { --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1); }
+
+/* gentle page fade on load (smoother page switches) */
+html.js body { animation: pageIn 0.5s var(--ease-smooth) both; }
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* reveals: longer, silkier */
+.reveal {
+  transform: translateY(20px);
+  transition: opacity 0.9s var(--ease-smooth), transform 0.9s var(--ease-smooth);
+}
+
+/* header state change */
+.site-header {
+  transition: background 0.4s var(--ease-smooth), box-shadow 0.4s var(--ease-smooth), padding 0.4s var(--ease-smooth);
+}
+
+/* cards & interactive elements */
+.card, .gallery-card, .timeline li, .filter-btn, .principle {
+  transition: transform 0.35s var(--ease-smooth), box-shadow 0.35s var(--ease-smooth), border-color 0.35s var(--ease-smooth), background 0.35s var(--ease-smooth), color 0.35s var(--ease-smooth);
+}
+.btn {
+  transition: transform 0.3s var(--ease-smooth), box-shadow 0.3s var(--ease-smooth), background 0.3s var(--ease-smooth), color 0.3s var(--ease-smooth), border-color 0.3s var(--ease-smooth);
+}
+.nav-links a:not(.btn) { transition: color 0.3s var(--ease-smooth); }
+.hotspot { transition: background 0.3s var(--ease-smooth), transform 0.3s var(--ease-smooth); }
+.to-top { transition: opacity 0.3s var(--ease-smooth), transform 0.3s var(--ease-smooth), background 0.3s var(--ease-smooth); }
+.gallery-thumb { transition: transform 0.5s var(--ease-smooth); }
+
+/* mobile menu: silkier slide */
+@media (max-width: 860px) {
+  .nav-links { transition: transform 0.45s var(--ease-smooth); }
+}
+
+/* chat panel: soft pop-in */
+.chat-panel.is-open { animation: chatIn 0.32s var(--ease-smooth) both; }
+@keyframes chatIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.97); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* faq answer fade */
+.faq-list details[open] p { animation: fadeSlide 0.35s var(--ease-smooth) both; }
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(5px); }
+  to   { opacity: 1; transform: none; }
+}
