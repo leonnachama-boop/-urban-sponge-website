@@ -913,3 +913,71 @@ h2 { font-weight: 800; }
 }
 .to-top.show { opacity: 1; pointer-events: auto; transform: none; }
 .to-top:hover { background: var(--green-pale); }
+
+/* ============================================================
+   LIQUID GLASS (Apple-style) — glass via ::before so the
+   fixed mobile menu keeps viewport positioning
+   ============================================================ */
+.site-header,
+.site-header.scrolled { background: transparent; }
+.site-header { position: fixed; }
+.site-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.58));
+  backdrop-filter: blur(18px) saturate(170%);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: 0 10px 34px rgba(13, 59, 46, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+/* dark glass variant on the home hero */
+.site-header.on-dark:not(.scrolled)::before {
+  background: linear-gradient(180deg, rgba(8, 42, 32, 0.62), rgba(8, 42, 32, 0.42));
+  border-bottom-color: rgba(255, 255, 255, 0.16);
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+/* glossy highlight on buttons */
+.btn { box-shadow: 0 10px 24px rgba(13, 59, 46, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.28); }
+.btn-ghost { box-shadow: inset 0 0 0 2px var(--green-dark), inset 0 1px 0 rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.08); backdrop-filter: blur(6px); }
+
+/* glass chat panel + fab */
+.chat-panel {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(20px) saturate(170%);
+  -webkit-backdrop-filter: blur(20px) saturate(170%);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+}
+.chat-fab {
+  background: linear-gradient(145deg, rgba(30, 107, 79, 0.92), rgba(13, 59, 46, 0.92));
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 12px 30px rgba(13, 59, 46, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+/* glass detail panels + faq */
+.principle-detail, .city-detail, .faq-list details {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(12px) saturate(150%);
+  -webkit-backdrop-filter: blur(12px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+/* glass mobile menu overlay */
+@media (max-width: 860px) {
+  .nav-links {
+    background: rgba(8, 42, 32, 0.72);
+    backdrop-filter: blur(22px) saturate(170%);
+    -webkit-backdrop-filter: blur(22px) saturate(170%);
+    border-left: 1px solid rgba(255, 255, 255, 0.14);
+  }
+}
+
+/* glass to-top button */
+.to-top {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
