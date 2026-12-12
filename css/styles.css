@@ -1221,3 +1221,5 @@ blockquote::before { -webkit-text-fill-color: var(--blue); color: var(--blue); }
   padding: 0.7rem 0;
   height: auto;
 }
+
+.fictional-note { font-size: 0.78rem; color: rgba(255, 255, 255, 0.5); margin-top: 0.5rem; }
