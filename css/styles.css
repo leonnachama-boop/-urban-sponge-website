@@ -794,3 +794,14 @@ blockquote::before { content: "“"; display: block; font-size: 3.4rem; color: v
 .site-header.on-dark:not(.scrolled) .brand-name em { color: var(--green-light); }
 .site-header.on-dark:not(.scrolled) .nav-links a:not(.btn) { color: rgba(255, 255, 255, 0.92); }
 .site-header.on-dark:not(.scrolled) .nav-toggle span { background: var(--white); }
+
+/* ---------- Bugfix: backdrop-filter on header breaks position:fixed mobile menu ---------- */
+.site-header,
+.site-header.scrolled,
+.site-header.on-dark:not(.scrolled) {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+@media (max-width: 860px) {
+  .nav-links.open { z-index: 120; }
+}
