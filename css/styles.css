@@ -981,3 +981,35 @@ h2 { font-weight: 800; }
   backdrop-filter: blur(10px);
   border: 1px solid rgba(255, 255, 255, 0.8);
 }
+
+/* ============================================================
+   ROBUSTNESS + DESKTOP / SMARTBOARD OPTIMIZATION
+   ============================================================ */
+
+/* content stays visible if JS fails */
+html:not(.js) .reveal { opacity: 1 !important; transform: none !important; }
+
+/* hero height: small-viewport-height fix (mobile Safari) */
+.hero { min-height: 100vh; min-height: 100svh; }
+
+/* nav crowding between 861px and 1150px */
+@media (min-width: 861px) and (max-width: 1150px) {
+  .nav-links { gap: 0.85rem; }
+  .nav-links a:not(.btn) { font-size: 0.84rem; }
+  .brand-name { font-size: 1.02rem; }
+}
+
+/* large desktop / school smartboard (e.g. 1920x1080) */
+@media (min-width: 1600px) {
+  html { font-size: 18px; }
+  .container { width: min(1280px, 90%); }
+  .section { padding: clamp(5rem, 10vw, 8.5rem) 0; }
+  .hero h1 { font-size: clamp(3rem, 6vw, 6rem); }
+  .lead { font-size: 1.3rem; max-width: 680px; }
+  .card-grid { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .card-icon { width: 62px; height: 62px; font-size: 1.9rem; }
+  .gallery-thumb { height: 180px; }
+  .ba-slider { height: clamp(300px, 34vw, 520px); }
+  .video-frame { max-width: 1080px; }
+  .chat-panel { width: 380px; max-height: 560px; }
+}
