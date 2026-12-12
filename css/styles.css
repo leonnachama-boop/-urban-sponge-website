@@ -1148,3 +1148,67 @@ html.js body { animation: pageIn 0.45s var(--ease-smooth) both; }
   }
   .menu-back button:hover { background: rgba(255, 255, 255, 0.3); transform: translateX(-2px); }
 }
+
+/* ============================================================
+   UI REWORK 2 + more visible gradient page transition
+   ============================================================ */
+
+/* gradient veil: longer and clearly visible */
+.page-fade { animation: veilOut 1.1s var(--ease-smooth) both; }
+html.js body { animation: pageIn 0.6s var(--ease-smooth) 0.15s both; }
+
+/* hero: more presence */
+.hero { padding: 10rem 0 6rem; }
+.hero h1 { font-weight: 800; letter-spacing: -0.03em; }
+.hero .lead { font-size: 1.22rem; }
+
+/* eyebrow with dot */
+.eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--blue);
+  margin-right: 0.5rem;
+  vertical-align: 1px;
+}
+
+/* cards: gradient border on hover */
+.card, .gallery-card, .timeline li, .mission-grid > div, .faq-list details {
+  border: 1px solid rgba(13, 59, 46, 0.08);
+  background: linear-gradient(var(--white), var(--white)) padding-box,
+              linear-gradient(135deg, rgba(143, 214, 164, 0.6), rgba(47, 168, 221, 0.6)) border-box;
+  border: 1px solid transparent;
+}
+.card:hover, .gallery-card:hover, .timeline li:hover {
+  background: linear-gradient(var(--white), var(--white)) padding-box,
+              linear-gradient(135deg, var(--green-light), var(--blue)) border-box;
+}
+
+/* alternating sections: subtle tint */
+.section-alt { background: linear-gradient(180deg, #ffffff 0%, var(--green-pale) 140%); }
+
+/* tables: gradient header */
+.data-table th { background: linear-gradient(90deg, var(--green-dark), var(--green)); }
+
+/* blockquote: gradient text */
+blockquote {
+  background: linear-gradient(92deg, var(--green-dark), var(--blue-deep));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+blockquote::before { -webkit-text-fill-color: var(--blue); color: var(--blue); }
+
+/* CTA band: richer gradient */
+.cta-band { background: linear-gradient(120deg, var(--green-dark) 0%, var(--blue-deep) 55%, var(--blue) 80%, var(--green-light) 130%); }
+
+/* footer: subtle gradient */
+.site-footer { background: linear-gradient(180deg, var(--green-darker), #051d15); }
+
+/* filter buttons: gradient when active */
+.filter-btn.is-active { background: var(--grad-primary); border-color: transparent; }
+
+/* principle active: gradient */
+.principle.is-active { background: var(--grad-primary); border-color: transparent; }
