@@ -18,22 +18,19 @@
     toggle.classList.toggle("open", open);
     toggle.setAttribute("aria-expanded", String(open));
   });
+  function closeMenu() {
+    links.classList.remove("open");
+    toggle.classList.remove("open");
+    toggle.setAttribute("aria-expanded", "false");
+  }
   links.addEventListener("click", function (e) {
-    if (e.target.tagName === "A") {
-      links.classList.remove("open");
-      toggle.classList.remove("open");
-      toggle.setAttribute("aria-expanded", "false");
-    }
+    if (e.target.tagName === "A" || e.target === links) { closeMenu(); }
   });
 
   /* Back button inside the mobile menu closes it */
   var menuBack = document.getElementById("menuBack");
   if (menuBack) {
-    menuBack.addEventListener("click", function () {
-      links.classList.remove("open");
-      toggle.classList.remove("open");
-      toggle.setAttribute("aria-expanded", "false");
-    });
+    menuBack.addEventListener("click", closeMenu);
   }
 
   /* Scroll-reveal animations */
