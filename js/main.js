@@ -26,6 +26,16 @@
     }
   });
 
+  /* Back button inside the mobile menu closes it */
+  var menuBack = document.getElementById("menuBack");
+  if (menuBack) {
+    menuBack.addEventListener("click", function () {
+      links.classList.remove("open");
+      toggle.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+    });
+  }
+
   /* Scroll-reveal animations */
   var revealEls = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
