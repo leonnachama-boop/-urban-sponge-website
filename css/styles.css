@@ -1212,3 +1212,12 @@ blockquote::before { -webkit-text-fill-color: var(--blue); color: var(--blue); }
 
 /* principle active: gradient */
 .principle.is-active { background: var(--grad-primary); border-color: transparent; }
+
+/* ---------- Bugfix: header must never change size/position ---------- */
+.site-header,
+.site-header.scrolled,
+.site-header.on-dark:not(.scrolled),
+.site-header.on-dark.scrolled {
+  padding: 0.7rem 0;
+  height: auto;
+}
